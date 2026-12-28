@@ -1,0 +1,5 @@
+[
+  { "nome": "ContactEase", "area": "Software Python", "stato": "su GitHub" },
+  { "nome": "Cyclistic", "area": "Data Engineering", "stato": "in lavorazione" },
+  { "nome": "Prezzi immobiliari", "area": "Machine Learning", "stato": "in lavorazione" }
+]
