@@ -12,8 +12,6 @@ Oggi studio AI Engineering con ProfessionAI e Data Engineering con Generation It
 
 [ContactEase](https://github.com/marianapellecchia/contactease): rubrica in Python con architettura a oggetti e test automatici.
 
-<img src="./assets/contributi.svg" width="100%" alt="Contributions: i miei contributi dell'ultimo anno come una rete neurale">
+<img src="./assets/strumenti.svg" width="100%" alt="Strumenti: Python, pandas, scikit-learn, SQL e PostgreSQL, Power BI, Git">
 
-**Tools:** Python, pandas, scikit-learn, SQL, PostgreSQL, Power BI, Git
-
-<a href="https://www.linkedin.com/in/marianapellecchia"><img src="./assets/scrivimi.svg" width="100%" alt="Scrivimi su LinkedIn"></a>
+<a href="https://www.linkedin.com/in/marianapellecchia"><img src="./assets/scrivimi.svg" height="38" alt="Scrivimi su LinkedIn"></a>
